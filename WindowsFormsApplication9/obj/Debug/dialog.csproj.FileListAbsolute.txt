@@ -1,0 +1,8 @@
+D:\New folder\dialog\WindowsFormsApplication9\bin\Debug\WindowsFormsApplication9.exe.config
+D:\New folder\dialog\WindowsFormsApplication9\obj\Debug\WindowsFormsApplication9.exe
+D:\New folder\dialog\WindowsFormsApplication9\obj\Debug\WindowsFormsApplication9.pdb
+D:\New folder\dialog\WindowsFormsApplication9\bin\Debug\WindowsFormsApplication9.exe
+D:\New folder\dialog\WindowsFormsApplication9\bin\Debug\WindowsFormsApplication9.pdb
+D:\New folder\dialog\WindowsFormsApplication9\obj\Debug\WindowsFormsApplication9.Form1.resources
+D:\New folder\dialog\WindowsFormsApplication9\obj\Debug\WindowsFormsApplication9.Properties.Resources.resources
+D:\New folder\dialog\WindowsFormsApplication9\obj\Debug\dialog.csproj.GenerateResource.Cache
